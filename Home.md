@@ -6,6 +6,8 @@
 
 ## デプロイフロー
 
+[gh-pages](https://github.com/tschaub/gh-pages)
+
 `deploy`ブランチで`npm run deploy`
 
 <br><br>
